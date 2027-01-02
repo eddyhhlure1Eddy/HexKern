@@ -14,6 +14,8 @@
 
 **2027-01-01 · V8**
 
+Test platform: Snapdragon, Hexagon V79 and V81.
+
 <p align="center">
   <img src="assets/v8-demo-20270101.gif" alt="V8 demo" width="360">
 </p>
