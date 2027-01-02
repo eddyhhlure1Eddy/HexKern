@@ -31,6 +31,12 @@ Coming soon.
 - All results will be shown in this repository and added over time.
 - Deployment requires experience. No deployment tutorial is provided.
 
+## Credits
+
+- Core concept: Eddy ([eddyhhlure1Eddy](https://github.com/eddyhhlure1Eddy))
+- Core compilation: 1207
+- Contributions to V5: Claude
+
 ## References
 
 - New SA-ODE by eddyhhlure1Eddy, the sampler used in this repository: [`hf_sa_ode.h`](zimage/v8/host/engine/hf_sa_ode.h). It inherits from ODE LowStep and borrows from ComfyUI's SA-Solver. The original SA-Solver needs at least 7 steps and is slow. The new SA-ODE needs only 5 steps, with very high quality.
