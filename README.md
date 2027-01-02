@@ -25,7 +25,7 @@
 | 0:23 | 768×1024 | 11.06 s | 2.77 s |
 | 0:34 | 1024×1024 | 14.55 s | 3.64 s |
 
-5 steps with SA-ODE, warm start. Per image is the batch time divided by 4. Clicks and waiting play at 3× speed; the times shown on screen are real.
+5 steps with SA-ODE. Per image is the batch time divided by 4. Clicks and waiting play at 3× speed; the times shown on screen are real.
 
 ---
 
