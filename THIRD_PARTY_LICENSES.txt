@@ -1,0 +1,31 @@
+SAMPLERS BY THE AUTHOR OF THIS REPOSITORY
+
+SA-ODE and ODE LowStep, by eddyhhlure1Eddy
+   https://github.com/eddyhhlure1Eddy/ode-ComfyUI-WanVideoWrapper
+
+Fused SA-ODE, by eddyhhlure1Eddy, the 5-step sampler used in this repository
+   inherits from the author's ODE LowStep and borrows from ComfyUI's SA-Solver
+   the original SA-Solver needs at least 7 steps and is slow
+   the new SA-ODE needs only 5 steps, with very high quality
+   zimage/v6_2/host/engine/hf_sa_ode.h
+   zimage/v8/host/engine/hf_sa_ode.h
+
+ODEv2 (I-Ching-Informed Adaptive ODE Scheduler), by eddyhhlure1Eddy
+   https://github.com/eddyhhlure1Eddy/I-Ching-Informed-Adaptive-ODE-Scheduler
+   https://doi.org/10.5281/zenodo.17445974
+
+SA-ODE by eddyhhlure1Eddy, also included by kijai in ComfyUI-WanVideoWrapper as FlowMatchSAODEStableScheduler
+   https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/wanvideo/schedulers/fm_sa_ode.py
+   commit 697fff7442cce6a8e32e4a0bc3ea3404ff379e3d, which names the first repository above as its source
+
+
+THIRD-PARTY SOURCES
+
+The sampler in hf_sa_ode.h is the author's fused SA-ODE, listed above.
+Its SA-Solver part comes from the open-source project below.
+
+
+1. ComfyUI
+   SA-Solver part only, from comfy/k_diffusion/sa_solver.py and sample_sa_solver in comfy/k_diffusion/sampling.py
+   https://github.com/Comfy-Org/ComfyUI (GPL-3.0)
+   which references https://github.com/scxue/SA-Solver (MIT License)
