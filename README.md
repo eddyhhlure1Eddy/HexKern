@@ -10,7 +10,24 @@
 
 ## Demos
 
-Coming soon.
+---
+
+**2027-01-01 · V8**
+
+<p align="center">
+  <img src="assets/v8-demo-20270101.gif" alt="V8 demo" width="360">
+</p>
+
+| In the video | Resolution | Batch of 4 | Per image |
+| --- | --- | --- | --- |
+| 0:05 | 512×512 | 4.44 s | 1.11 s |
+| 0:13 | 512×768 | 5.81 s | 1.45 s |
+| 0:23 | 768×1024 | 11.06 s | 2.77 s |
+| 0:34 | 1024×1024 | 14.55 s | 3.64 s |
+
+5 steps with SA-ODE, warm start. Per image is the batch time divided by 4. Clicks and waiting play at 3× speed; the times shown on screen are real.
+
+---
 
 ## Open-Source Roadmap
 
